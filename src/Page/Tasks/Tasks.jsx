@@ -51,6 +51,7 @@ const Tasks = () => {
 
         <TaskForm onAddTask={addTask} />
 
+        <h3 className='text-3xl text-center font-bold border-t-2 border-gray-500 p-5'>All Tasks Record</h3>
         <TaskFilter onSearch={searchTask} />
 
         <TaskList tasks={filteredTasks} onDelete={deleteTask} />

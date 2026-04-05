@@ -1,11 +1,13 @@
 const TaskFilter = ({ onSearch }) => {
   return (
-    <input
-      type="text"
-      placeholder="Search tasks..."
-      className="input input-bordered w-full mb-4"
-      onChange={(e) => onSearch(e.target.value)}
-    />
+    <div className="flex items-center justify-center my-4">
+      <input
+        type="text"
+        placeholder="Search tasks..."
+        className="input input-bordered w-8/12 rounded-xl"
+        onChange={(e) => onSearch(e.target.value)}
+      />
+    </div>
   );
 };
 
